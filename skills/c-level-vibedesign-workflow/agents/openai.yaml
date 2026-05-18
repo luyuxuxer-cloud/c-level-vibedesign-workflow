@@ -1,0 +1,7 @@
+interface:
+  display_name: "C-level Vibedesign Workflow"
+  short_description: "PRD-to-Figma workflow for mature product changes"
+  default_prompt: "Use $c-level-vibedesign-workflow to turn this product requirement into a Figma-ready design flow."
+
+policy:
+  allow_implicit_invocation: true
